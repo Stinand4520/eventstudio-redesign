@@ -22,6 +22,7 @@ const CAMPAIGNS = {
   'live-streaming': { label: 'Live streaming',                thanks: '/live-streaming-thank-you' },
   'associations': { label: 'AV Compare (Associations email)', thanks: '/av-compare-associations-thank-you' },
   'live-event-production': { label: 'Live event production contact form', thanks: '/live-event-production-thank-you' },
+  'control-room-dave': { label: 'Control Room: Dave will sort it', thanks: '/dave-will-sort-it-thank-you' },
   // Contact forms that show "thanks" on the page itself (no thank-you page, so no redirect)
   'home':                 { label: 'Home page contact form',       thanks: null },
   'case-studies':         { label: 'Case studies contact form',    thanks: null },
