@@ -25,6 +25,7 @@ const CAMPAIGNS = {
   'control-room-dave': { label: 'Control Room: Dave will sort it', thanks: '/dave-will-sort-it-thank-you' },
   'control-room-broadcast': { label: 'Control Room: A video call is not a broadcast', thanks: '/a-video-call-is-not-a-broadcast-thank-you' },
   'control-room-robot': { label: 'Control Room: The robot will not call your show', thanks: '/the-robot-will-not-call-your-show-thank-you' },
+  'control-room-ai-staff': { label: 'Control Room: My New AI Staff Work 24/7 and Never Sulk', thanks: '/my-new-ai-staff-never-sulk-thank-you' },
   // Contact forms that show "thanks" on the page itself (no thank-you page, so no redirect)
   'home':                 { label: 'Home page contact form',       thanks: null },
   'case-studies':         { label: 'Case studies contact form',    thanks: null },
